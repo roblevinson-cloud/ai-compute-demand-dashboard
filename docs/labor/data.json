@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T21:14:46.678636+00:00",
+  "generated_at": "2026-11-28T19:58:55.346713+00:00",
   "source": "https://where2bro.com/hot-spots/",
   "methodology": {
     "scope": "Explicitly identifiable data-center-related electrician calls only; conservative by design.",
@@ -59,31 +59,31 @@
     {
       "market": "Atlanta",
       "date": "2026-11-30",
-      "openings": 267,
-      "intensity": 43.5,
+      "openings": 293,
+      "intensity": 43.3,
       "lat": 33.749,
       "lon": -84.388,
       "state": "GA",
       "projects": [
         {
           "project": "QTS",
-          "openings": 209
+          "openings": 221
         },
         {
           "project": "Switch",
-          "openings": 21
+          "openings": 29
+        },
+        {
+          "project": "DataBank",
+          "openings": 20
         },
         {
           "project": "Equinix",
           "openings": 20
         },
         {
-          "project": "DataBank",
-          "openings": 12
-        },
-        {
           "project": "Unclassified data center",
-          "openings": 4
+          "openings": 2
         },
         {
           "project": "Vantage",
@@ -331,7 +331,7 @@
     },
     {
       "market": "Kansas City",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "openings": 3,
       "intensity": 13.9,
       "lat": 39.0997,
@@ -436,7 +436,7 @@
     },
     {
       "market": "Toledo\u2013Bowling Green",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "openings": 0,
       "intensity": 0.0,
       "lat": 41.3748,
@@ -568,8 +568,8 @@
     {
       "market": "Atlanta",
       "date": "2026-11-30",
-      "openings": 267,
-      "intensity": 43.5
+      "openings": 293,
+      "intensity": 43.3
     },
     {
       "market": "Austin, Tx",
@@ -1514,6 +1514,12 @@
       "intensity": 13.9
     },
     {
+      "market": "Kansas City",
+      "date": "2026-11-30",
+      "openings": 3,
+      "intensity": 13.9
+    },
+    {
       "market": "Memphis, Tn",
       "date": "2026-09-14",
       "openings": 6,
@@ -2046,6 +2052,12 @@
       "date": "2026-11-27",
       "openings": 0,
       "intensity": 0.0
+    },
+    {
+      "market": "Toledo\u2013Bowling Green",
+      "date": "2026-11-30",
+      "openings": 0,
+      "intensity": 0.0
     }
   ],
   "changes": [
@@ -2532,6 +2544,72 @@
       }
     },
     {
+      "market": "Atlanta",
+      "from_date": "2026-11-23",
+      "to_date": "2026-11-30",
+      "from_openings": 267,
+      "to_openings": 293,
+      "change_openings": 26,
+      "change_pct": 9.7,
+      "from_intensity": 43.5,
+      "to_intensity": 43.3,
+      "change_intensity": -0.2,
+      "projects": [
+        {
+          "project": "QTS",
+          "from_openings": 209,
+          "to_openings": 221,
+          "change_openings": 12
+        },
+        {
+          "project": "DataBank",
+          "from_openings": 12,
+          "to_openings": 20,
+          "change_openings": 8
+        },
+        {
+          "project": "Switch",
+          "from_openings": 21,
+          "to_openings": 29,
+          "change_openings": 8
+        },
+        {
+          "project": "Unclassified data center",
+          "from_openings": 4,
+          "to_openings": 2,
+          "change_openings": -2
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            40.0,
+            48.0,
+            50.0,
+            56.0,
+            58.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        },
+        "to": {
+          "weekly_hours": [
+            40.0,
+            48.0,
+            50.0,
+            56.0,
+            58.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
       "market": "Indianapolis\u2013Mooresville",
       "from_date": "2026-11-23",
       "to_date": "2026-11-30",
@@ -2710,47 +2788,6 @@
       }
     },
     {
-      "market": "Atlanta",
-      "from_date": "2026-11-23",
-      "to_date": "2026-11-30",
-      "from_openings": 267,
-      "to_openings": 267,
-      "change_openings": 0,
-      "change_pct": 0.0,
-      "from_intensity": 43.5,
-      "to_intensity": 43.5,
-      "change_intensity": 0.0,
-      "projects": [],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            40.0,
-            48.0,
-            50.0,
-            56.0,
-            58.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            40.0,
-            48.0,
-            50.0,
-            56.0,
-            58.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        }
-      }
-    },
-    {
       "market": "Columbus\u2013New Albany",
       "from_date": "2026-11-23",
       "to_date": "2026-11-30",
@@ -2760,6 +2797,35 @@
       "change_pct": null,
       "from_intensity": 0.0,
       "to_intensity": 0.0,
+      "change_intensity": 0.0,
+      "projects": [],
+      "conditions": {
+        "from": {
+          "weekly_hours": [],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        },
+        "to": {
+          "weekly_hours": [],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
+      "market": "Kansas City",
+      "from_date": "2026-11-27",
+      "to_date": "2026-11-30",
+      "from_openings": 3,
+      "to_openings": 3,
+      "change_openings": 0,
+      "change_pct": 0.0,
+      "from_intensity": 13.9,
+      "to_intensity": 13.9,
       "change_intensity": 0.0,
       "projects": [],
       "conditions": {
@@ -2818,52 +2884,14 @@
     },
     {
       "market": "Toledo\u2013Bowling Green",
-      "from_date": "2026-11-23",
-      "to_date": "2026-11-27",
-      "from_openings": 3,
+      "from_date": "2026-11-27",
+      "to_date": "2026-11-30",
+      "from_openings": 0,
       "to_openings": 0,
-      "change_openings": -3,
-      "change_pct": -100.0,
-      "from_intensity": 33.9,
-      "to_intensity": 0.0,
-      "change_intensity": -33.9,
-      "projects": [
-        {
-          "project": "Project Accordion",
-          "from_openings": 3,
-          "to_openings": 0,
-          "change_openings": -3
-        }
-      ],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            60.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        }
-      }
-    },
-    {
-      "market": "Kansas City",
-      "from_date": "2026-11-25",
-      "to_date": "2026-11-27",
-      "from_openings": 3,
-      "to_openings": 3,
       "change_openings": 0,
-      "change_pct": 0.0,
-      "from_intensity": 13.9,
-      "to_intensity": 13.9,
+      "change_pct": null,
+      "from_intensity": 0.0,
+      "to_intensity": 0.0,
       "change_intensity": 0.0,
       "projects": [],
       "conditions": {
