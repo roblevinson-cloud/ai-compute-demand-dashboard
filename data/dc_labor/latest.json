@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:58:06.446345+00:00",
+  "generated_at": "2026-12-02T02:20:48.705913+00:00",
   "source": "https://where2bro.com/hot-spots/",
   "methodology": {
     "scope": "Explicitly identifiable data-center-related electrician calls only; conservative by design.",
@@ -231,6 +231,25 @@
       ]
     },
     {
+      "market": "Kansas City",
+      "date": "2026-12-02",
+      "openings": 26,
+      "intensity": 33.2,
+      "lat": 39.0997,
+      "lon": -94.5786,
+      "state": "MO",
+      "projects": [
+        {
+          "project": "Google",
+          "openings": 18
+        },
+        {
+          "project": "Unclassified data center",
+          "openings": 8
+        }
+      ]
+    },
+    {
       "market": "Northern Virginia / DC",
       "date": "2026-11-30",
       "openings": 318,
@@ -250,21 +269,6 @@
         {
           "project": "DataBank",
           "openings": 8
-        }
-      ]
-    },
-    {
-      "market": "Kansas City",
-      "date": "2026-12-01",
-      "openings": 15,
-      "intensity": 31.3,
-      "lat": 39.0997,
-      "lon": -94.5786,
-      "state": "MO",
-      "projects": [
-        {
-          "project": "Google",
-          "openings": 15
         }
       ]
     },
@@ -1526,6 +1530,12 @@
       "intensity": 31.3
     },
     {
+      "market": "Kansas City",
+      "date": "2026-12-02",
+      "openings": 26,
+      "intensity": 33.2
+    },
+    {
       "market": "Memphis, Tn",
       "date": "2026-09-14",
       "openings": 6,
@@ -2069,26 +2079,34 @@
   "changes": [
     {
       "market": "Kansas City",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-01",
-      "from_openings": 3,
-      "to_openings": 15,
-      "change_openings": 12,
-      "change_pct": 400.0,
-      "from_intensity": 13.9,
-      "to_intensity": 31.3,
-      "change_intensity": 17.4,
+      "from_date": "2026-12-01",
+      "to_date": "2026-12-02",
+      "from_openings": 15,
+      "to_openings": 26,
+      "change_openings": 11,
+      "change_pct": 73.3,
+      "from_intensity": 31.3,
+      "to_intensity": 33.2,
+      "change_intensity": 1.9,
       "projects": [
         {
+          "project": "Unclassified data center",
+          "from_openings": 0,
+          "to_openings": 8,
+          "change_openings": 8
+        },
+        {
           "project": "Google",
-          "from_openings": 3,
-          "to_openings": 15,
-          "change_openings": 12
+          "from_openings": 15,
+          "to_openings": 18,
+          "change_openings": 3
         }
       ],
       "conditions": {
         "from": {
-          "weekly_hours": [],
+          "weekly_hours": [
+            50.0
+          ],
           "base_hourly": [],
           "incentive_hourly": [],
           "per_diem_daily": [],
@@ -2096,7 +2114,8 @@
         },
         "to": {
           "weekly_hours": [
-            50.0
+            50.0,
+            58.0
           ],
           "base_hourly": [],
           "incentive_hourly": [],
