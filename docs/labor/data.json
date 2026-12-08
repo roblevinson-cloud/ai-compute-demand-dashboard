@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:03:20.792930+00:00",
+  "generated_at": "2026-12-08T01:57:14.995290+00:00",
   "source": "https://where2bro.com/hot-spots/",
   "methodology": {
     "scope": "Explicitly identifiable data-center-related electrician calls only; conservative by design.",
@@ -337,21 +337,6 @@
       ]
     },
     {
-      "market": "Kansas City",
-      "date": "2026-12-07",
-      "openings": 5,
-      "intensity": 16.7,
-      "lat": 39.0997,
-      "lon": -94.5786,
-      "state": "MO",
-      "projects": [
-        {
-          "project": "Google",
-          "openings": 5
-        }
-      ]
-    },
-    {
       "market": "Lincoln, Ne",
       "date": "2026-12-07",
       "openings": 4,
@@ -363,6 +348,21 @@
         {
           "project": "Unclassified data center",
           "openings": 4
+        }
+      ]
+    },
+    {
+      "market": "Kansas City",
+      "date": "2026-12-08",
+      "openings": 3,
+      "intensity": 13.9,
+      "lat": 39.0997,
+      "lon": -94.5786,
+      "state": "MO",
+      "projects": [
+        {
+          "project": "Google",
+          "openings": 3
         }
       ]
     },
@@ -1617,6 +1617,12 @@
       "intensity": 16.7
     },
     {
+      "market": "Kansas City",
+      "date": "2026-12-08",
+      "openings": 3,
+      "intensity": 13.9
+    },
+    {
       "market": "Lincoln, Ne",
       "date": "2026-12-07",
       "openings": 4,
@@ -2207,6 +2213,44 @@
   ],
   "changes": [
     {
+      "market": "Kansas City",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-08",
+      "from_openings": 5,
+      "to_openings": 3,
+      "change_openings": -2,
+      "change_pct": -40.0,
+      "from_intensity": 16.7,
+      "to_intensity": 13.9,
+      "change_intensity": -2.8,
+      "projects": [
+        {
+          "project": "Google",
+          "from_openings": 5,
+          "to_openings": 3,
+          "change_openings": -2
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            50.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        },
+        "to": {
+          "weekly_hours": [],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
       "market": "Dallas\u2013Fort Worth",
       "from_date": "2026-11-30",
       "to_date": "2026-12-07",
@@ -2292,47 +2336,6 @@
         },
         "to": {
           "weekly_hours": [],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        }
-      }
-    },
-    {
-      "market": "Kansas City",
-      "from_date": "2026-12-03",
-      "to_date": "2026-12-07",
-      "from_openings": 27,
-      "to_openings": 5,
-      "change_openings": -22,
-      "change_pct": -81.5,
-      "from_intensity": 41.3,
-      "to_intensity": 16.7,
-      "change_intensity": -24.6,
-      "projects": [
-        {
-          "project": "Google",
-          "from_openings": 27,
-          "to_openings": 5,
-          "change_openings": -22
-        }
-      ],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            50.0,
-            58.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            50.0
-          ],
           "base_hourly": [],
           "incentive_hourly": [],
           "per_diem_daily": [],
@@ -3285,15 +3288,6 @@
       "from_openings": 24,
       "to_openings": 0,
       "change_pct": -100.0,
-      "flag": "Potential deceleration \u2014 verify direct local board / project phase"
-    },
-    {
-      "market": "Kansas City",
-      "from_date": "2026-12-03",
-      "to_date": "2026-12-07",
-      "from_openings": 27,
-      "to_openings": 5,
-      "change_pct": -81.5,
       "flag": "Potential deceleration \u2014 verify direct local board / project phase"
     },
     {
