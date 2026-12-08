@@ -156,8 +156,15 @@
       "reported_number": "92.8",
       "reported_unit": "10,000 vehicles",
       "url": "https://www.cada.cn/Trends/info_91_10597.html"
+    },
+    {
+      "period": "2026-11",
+      "units": 882000,
+      "reported_number": "88.2",
+      "reported_unit": "10,000 vehicles",
+      "url": "https://www.cada.cn/Trends/info_91_10605.html"
     }
   ],
-  "last_attempt_utc": "2026-12-08T02:16:16.395213+00:00",
+  "last_attempt_utc": "2026-12-08T23:38:44.619970+00:00",
   "refresh_errors": []
 }
