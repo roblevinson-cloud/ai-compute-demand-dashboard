@@ -1,0 +1,103 @@
+{
+  "calls_raw": [
+    {
+      "vessel": "BLOOMING FUTURE",
+      "program_id": "24465",
+      "duv": "572932026",
+      "etb": "2026-12-15",
+      "etd": "2026-12-16",
+      "status": "Scheduled",
+      "qty_kt": 59.760484,
+      "operator": "BRASKEM S.A (OPERATORA PORTU\u00c1RIA)",
+      "source_asof": "2026-12-09",
+      "source": "https://codeba.gov.br/eficiente/sites/portalcodeba/pt-br/porto_aratu.php?secao=tportos_aratu",
+      "fleet": "Future LR1",
+      "notes": "Planned quantity; completed discharge unverified."
+    },
+    {
+      "vessel": "BLOOMING FUTURE",
+      "program_id": "24463",
+      "duv": "572932026",
+      "etb": "2026-12-06",
+      "etd": "2026-12-08",
+      "status": "Scheduled",
+      "qty_kt": 59.760484,
+      "operator": "BRASKEM S.A (OPERATORA PORTU\u00c1RIA)",
+      "source_asof": "2026-12-09",
+      "source": "https://codeba.gov.br/eficiente/sites/portalcodeba/pt-br/porto_aratu.php?secao=tportos_aratu",
+      "fleet": "Future LR1",
+      "notes": "Planned quantity; completed discharge unverified."
+    },
+    {
+      "vessel": "ISABELLA M II",
+      "program_id": "24459",
+      "duv": "569302026",
+      "etb": "2026-12-11",
+      "etd": "2026-12-13",
+      "status": "Anchored / Awaiting berth",
+      "qty_kt": 27.6,
+      "operator": "BRASKEM S.A (OPERATORA PORTU\u00c1RIA)",
+      "source_asof": "2026-12-09",
+      "source": "https://codeba.gov.br/eficiente/sites/portalcodeba/pt-br/porto_aratu.php?secao=tportos_aratu",
+      "fleet": "Third-party",
+      "notes": "Planned quantity; completed discharge unverified."
+    }
+  ],
+  "calls_deduplicated": [
+    {
+      "vessel": "BLOOMING FUTURE",
+      "program_id": "24465",
+      "duv": "572932026",
+      "etb": "2026-12-15",
+      "etd": "2026-12-16",
+      "status": "Scheduled",
+      "qty_kt": 59.760484,
+      "operator": "BRASKEM S.A (OPERATORA PORTU\u00c1RIA)",
+      "source_asof": "2026-12-09",
+      "source": "https://codeba.gov.br/eficiente/sites/portalcodeba/pt-br/porto_aratu.php?secao=tportos_aratu",
+      "fleet": "Future LR1",
+      "notes": "Planned quantity; completed discharge unverified."
+    },
+    {
+      "vessel": "ISABELLA M II",
+      "program_id": "24459",
+      "duv": "569302026",
+      "etb": "2026-12-11",
+      "etd": "2026-12-13",
+      "status": "Anchored / Awaiting berth",
+      "qty_kt": 27.6,
+      "operator": "BRASKEM S.A (OPERATORA PORTU\u00c1RIA)",
+      "source_asof": "2026-12-09",
+      "source": "https://codeba.gov.br/eficiente/sites/portalcodeba/pt-br/porto_aratu.php?secao=tportos_aratu",
+      "fleet": "Third-party",
+      "notes": "Planned quantity; completed discharge unverified."
+    }
+  ],
+  "refresh": {
+    "checked_at": "2026-12-09",
+    "published_at": "2026-12-09",
+    "imports_through": "2026-10",
+    "customs_through": "2026-10",
+    "national_through": "2026-10",
+    "national_changed": true,
+    "customs_changed": false,
+    "current_calls": 2,
+    "braskem_confirmed_calls": 2,
+    "known_queue_kt": 87.360484,
+    "unconfirmed_operator_kt": 0,
+    "unknown_quantity_calls": 0,
+    "absent_calls": [
+      "HAFNIA ANDREA",
+      "GEM LATOYA",
+      "CLYDE (DUV 483712026)"
+    ],
+    "source_workbook": "Braskem_Naphtha_Arrival_Monitor_Updated_2026-11-24.xlsx",
+    "source_sha256": {
+      "anp.csv": "14cf0f75ddc862f041d4d4998320c8f4a6e6076257daf6832963420e31698120",
+      "customs.xlsx": "93b967a3460f31372056d9ed06db9fbc5f665a91a914f9fd07cd625a06da8bf9",
+      "codeba.html": "ac53c38be5815d69b092b2ac8d006a44fa4d7f03c27af6ee563204e7c8281e7c"
+    },
+    "notes": "Three raw rows deduplicated into two calls by DUV. Blooming DUV 572932026 uses later program 24465 / ETB Dec-15. Workbook download retains its November 24 snapshot; current CSV/JSON reflect this refresh.",
+    "september_revision_kt": 0.2679990000000032
+  }
+}
