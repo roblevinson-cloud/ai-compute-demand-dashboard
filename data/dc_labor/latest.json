@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:15:42.062278+00:00",
+  "generated_at": "2026-12-10T02:57:57.008708+00:00",
   "source": "https://where2bro.com/hot-spots/",
   "methodology": {
     "scope": "Explicitly identifiable data-center-related electrician calls only; conservative by design.",
@@ -53,6 +53,21 @@
         {
           "project": "Google",
           "openings": 15
+        }
+      ]
+    },
+    {
+      "market": "Kansas City",
+      "date": "2026-12-10",
+      "openings": 31,
+      "intensity": 50.8,
+      "lat": 39.0997,
+      "lon": -94.5786,
+      "state": "MO",
+      "projects": [
+        {
+          "project": "Google",
+          "openings": 31
         }
       ]
     },
@@ -348,21 +363,6 @@
         {
           "project": "Unclassified data center",
           "openings": 4
-        }
-      ]
-    },
-    {
-      "market": "Kansas City",
-      "date": "2026-12-08",
-      "openings": 3,
-      "intensity": 13.9,
-      "lat": 39.0997,
-      "lon": -94.5786,
-      "state": "MO",
-      "projects": [
-        {
-          "project": "Google",
-          "openings": 3
         }
       ]
     },
@@ -1623,6 +1623,12 @@
       "intensity": 13.9
     },
     {
+      "market": "Kansas City",
+      "date": "2026-12-10",
+      "openings": 31,
+      "intensity": 50.8
+    },
+    {
       "market": "Lincoln, Ne",
       "date": "2026-12-07",
       "openings": 4,
@@ -2214,35 +2220,35 @@
   "changes": [
     {
       "market": "Kansas City",
-      "from_date": "2026-12-07",
-      "to_date": "2026-12-08",
-      "from_openings": 5,
-      "to_openings": 3,
-      "change_openings": -2,
-      "change_pct": -40.0,
-      "from_intensity": 16.7,
-      "to_intensity": 13.9,
-      "change_intensity": -2.8,
+      "from_date": "2026-12-08",
+      "to_date": "2026-12-10",
+      "from_openings": 3,
+      "to_openings": 31,
+      "change_openings": 28,
+      "change_pct": 933.3,
+      "from_intensity": 13.9,
+      "to_intensity": 50.8,
+      "change_intensity": 36.9,
       "projects": [
         {
           "project": "Google",
-          "from_openings": 5,
-          "to_openings": 3,
-          "change_openings": -2
+          "from_openings": 3,
+          "to_openings": 31,
+          "change_openings": 28
         }
       ],
       "conditions": {
         "from": {
-          "weekly_hours": [
-            50.0
-          ],
+          "weekly_hours": [],
           "base_hourly": [],
           "incentive_hourly": [],
           "per_diem_daily": [],
           "ot_multiplier": []
         },
         "to": {
-          "weekly_hours": [],
+          "weekly_hours": [
+            58.0
+          ],
           "base_hourly": [],
           "incentive_hourly": [],
           "per_diem_daily": [],
