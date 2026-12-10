@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:57:57.008708+00:00",
+  "generated_at": "2026-12-10T22:36:32.672507+00:00",
   "source": "https://where2bro.com/hot-spots/",
   "methodology": {
     "scope": "Explicitly identifiable data-center-related electrician calls only; conservative by design.",
@@ -58,16 +58,16 @@
     },
     {
       "market": "Kansas City",
-      "date": "2026-12-10",
-      "openings": 31,
-      "intensity": 50.8,
+      "date": "2026-12-11",
+      "openings": 23,
+      "intensity": 49.8,
       "lat": 39.0997,
       "lon": -94.5786,
       "state": "MO",
       "projects": [
         {
           "project": "Google",
-          "openings": 31
+          "openings": 23
         }
       ]
     },
@@ -1629,6 +1629,12 @@
       "intensity": 50.8
     },
     {
+      "market": "Kansas City",
+      "date": "2026-12-11",
+      "openings": 23,
+      "intensity": 49.8
+    },
+    {
       "market": "Lincoln, Ne",
       "date": "2026-12-07",
       "openings": 4,
@@ -2220,26 +2226,28 @@
   "changes": [
     {
       "market": "Kansas City",
-      "from_date": "2026-12-08",
-      "to_date": "2026-12-10",
-      "from_openings": 3,
-      "to_openings": 31,
-      "change_openings": 28,
-      "change_pct": 933.3,
-      "from_intensity": 13.9,
-      "to_intensity": 50.8,
-      "change_intensity": 36.9,
+      "from_date": "2026-12-10",
+      "to_date": "2026-12-11",
+      "from_openings": 31,
+      "to_openings": 23,
+      "change_openings": -8,
+      "change_pct": -25.8,
+      "from_intensity": 50.8,
+      "to_intensity": 49.8,
+      "change_intensity": -1.0,
       "projects": [
         {
           "project": "Google",
-          "from_openings": 3,
-          "to_openings": 31,
-          "change_openings": 28
+          "from_openings": 31,
+          "to_openings": 23,
+          "change_openings": -8
         }
       ],
       "conditions": {
         "from": {
-          "weekly_hours": [],
+          "weekly_hours": [
+            58.0
+          ],
           "base_hourly": [],
           "incentive_hourly": [],
           "per_diem_daily": [],
