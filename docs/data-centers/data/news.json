@@ -1,6 +1,18 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-11",
   "items": [
+    {
+      "date": "2026-12-11",
+      "source": "Data Center Dynamics",
+      "tag": "CONSTRUCTION / PROJECT JUPITER",
+      "headline": "Two more buildings topped out at Project Jupiter campus in New Mexico",
+      "url": "https://www.datacenterdynamics.com/en/news/two-more-buildings-topped-out-at-project-jupiter-campus-in-new-mexico/",
+      "matched_project": "Project Jupiter",
+      "match_score": 4,
+      "match_terms": [
+        "project jupiter"
+      ]
+    },
     {
       "date": "2026-12-07",
       "source": "Data Center Dynamics",
