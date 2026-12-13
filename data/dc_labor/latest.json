@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:30:31.954648+00:00",
+  "generated_at": "2026-12-13T04:22:18.905262+00:00",
   "source": "https://where2bro.com/hot-spots/",
   "methodology": {
     "scope": "Explicitly identifiable data-center-related electrician calls only; conservative by design.",
@@ -8,17 +8,17 @@
   },
   "markets": [
     {
-      "market": "Indianapolis\u2013Mooresville",
-      "date": "2026-12-07",
-      "openings": 70,
-      "intensity": 60.0,
-      "lat": 39.6128,
-      "lon": -86.3742,
-      "state": "IN",
+      "market": "El Paso\u2013Santa Teresa",
+      "date": "2026-12-14",
+      "openings": 9,
+      "intensity": 69.7,
+      "lat": 31.8559,
+      "lon": -106.6389,
+      "state": "TX/NM",
       "projects": [
         {
-          "project": "Google",
-          "openings": 70
+          "project": "Meta El Paso",
+          "openings": 9
         }
       ]
     },
@@ -57,52 +57,79 @@
       ]
     },
     {
-      "market": "Dallas\u2013Fort Worth",
-      "date": "2026-12-07",
-      "openings": 71,
-      "intensity": 49.0,
-      "lat": 32.7767,
-      "lon": -96.797,
-      "state": "TX",
+      "market": "Indianapolis\u2013Mooresville",
+      "date": "2026-12-14",
+      "openings": 33,
+      "intensity": 52.4,
+      "lat": 39.6128,
+      "lon": -86.3742,
+      "state": "IN",
       "projects": [
         {
-          "project": "QTS",
-          "openings": 71
+          "project": "Google",
+          "openings": 33
+        }
+      ]
+    },
+    {
+      "market": "Reno",
+      "date": "2026-12-14",
+      "openings": 24,
+      "intensity": 45.2,
+      "lat": 39.5296,
+      "lon": -119.8138,
+      "state": "NV",
+      "projects": [
+        {
+          "project": "EdgeCore",
+          "openings": 20
+        },
+        {
+          "project": "Bighorn Data Center",
+          "openings": 2
+        },
+        {
+          "project": "Vantage",
+          "openings": 1
+        },
+        {
+          "project": "Unclassified data center",
+          "openings": 1
         }
       ]
     },
     {
       "market": "Atlanta",
-      "date": "2026-12-07",
-      "openings": 284,
-      "intensity": 43.8,
+      "date": "2026-12-14",
+      "openings": 309,
+      "intensity": 42.4,
       "lat": 33.749,
       "lon": -84.388,
       "state": "GA",
       "projects": [
         {
           "project": "QTS",
-          "openings": 235
+          "openings": 241
         },
         {
           "project": "Switch",
-          "openings": 23
+          "openings": 27
         },
         {
           "project": "Equinix",
-          "openings": 15
+          "openings": 23
+        },
+        {
+          "project": "Unclassified data center",
+          "openings": 10
         },
         {
           "project": "Vantage",
-          "openings": 5
+          "openings": 4
         },
         {
           "project": "DataBank",
           "openings": 4
-        },
-        {
-          "project": "Unclassified data center",
-          "openings": 2
         }
       ]
     },
@@ -122,23 +149,27 @@
       ]
     },
     {
-      "market": "Columbus\u2013New Albany",
-      "date": "2026-12-07",
-      "openings": 21,
-      "intensity": 41.5,
-      "lat": 40.0812,
-      "lon": -82.8088,
-      "state": "OH",
+      "market": "Cedar Rapids",
+      "date": "2026-12-14",
+      "openings": 25,
+      "intensity": 41.8,
+      "lat": 41.9779,
+      "lon": -91.6656,
+      "state": "IA",
       "projects": [
         {
-          "project": "Unclassified data center",
-          "openings": 21
+          "project": "QTS",
+          "openings": 16
+        },
+        {
+          "project": "EWD Data Center",
+          "openings": 9
         }
       ]
     },
     {
       "market": "Racine / SE Wisconsin",
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "openings": 90,
       "intensity": 40.5,
       "lat": 42.7261,
@@ -148,25 +179,6 @@
         {
           "project": "Microsoft",
           "openings": 90
-        }
-      ]
-    },
-    {
-      "market": "Cedar Rapids",
-      "date": "2026-12-07",
-      "openings": 22,
-      "intensity": 39.8,
-      "lat": 41.9779,
-      "lon": -91.6656,
-      "state": "IA",
-      "projects": [
-        {
-          "project": "QTS",
-          "openings": 15
-        },
-        {
-          "project": "EWD Data Center",
-          "openings": 7
         }
       ]
     },
@@ -186,47 +198,89 @@
       ]
     },
     {
-      "market": "Albuquerque / Rio Rancho",
-      "date": "2026-12-07",
-      "openings": 27,
-      "intensity": 38.5,
-      "lat": 35.159,
-      "lon": -106.68,
-      "state": "NM",
+      "market": "Dallas\u2013Fort Worth",
+      "date": "2026-12-14",
+      "openings": 87,
+      "intensity": 38.8,
+      "lat": 32.7767,
+      "lon": -96.797,
+      "state": "TX",
       "projects": [
         {
-          "project": "Meta / Facebook",
-          "openings": 27
+          "project": "QTS",
+          "openings": 48
+        },
+        {
+          "project": "DataBank",
+          "openings": 15
+        },
+        {
+          "project": "Stream Data Centers",
+          "openings": 14
+        },
+        {
+          "project": "Aligned",
+          "openings": 10
         }
       ]
     },
     {
       "market": "Milwaukee / SE Wisconsin",
-      "date": "2026-12-07",
-      "openings": 104,
-      "intensity": 37.4,
+      "date": "2026-12-14",
+      "openings": 103,
+      "intensity": 37.6,
       "lat": 43.0389,
       "lon": -87.9065,
       "state": "WI",
       "projects": [
         {
           "project": "Port Washington Data Center",
-          "openings": 104
+          "openings": 103
+        }
+      ]
+    },
+    {
+      "market": "Albuquerque / Rio Rancho",
+      "date": "2026-12-14",
+      "openings": 31,
+      "intensity": 37.5,
+      "lat": 35.159,
+      "lon": -106.68,
+      "state": "NM",
+      "projects": [
+        {
+          "project": "Meta / Facebook",
+          "openings": 31
+        }
+      ]
+    },
+    {
+      "market": "Amarillo, Tx",
+      "date": "2026-12-14",
+      "openings": 30,
+      "intensity": 36.3,
+      "lat": null,
+      "lon": null,
+      "state": null,
+      "projects": [
+        {
+          "project": "Unclassified data center",
+          "openings": 30
         }
       ]
     },
     {
       "market": "Des Moines\u2013Altoona",
-      "date": "2026-12-07",
-      "openings": 22,
-      "intensity": 35.0,
+      "date": "2026-12-14",
+      "openings": 20,
+      "intensity": 34.4,
       "lat": 41.6442,
       "lon": -93.4647,
       "state": "IA",
       "projects": [
         {
           "project": "Unclassified data center",
-          "openings": 22
+          "openings": 20
         }
       ]
     },
@@ -247,107 +301,73 @@
     },
     {
       "market": "Austin, Tx",
-      "date": "2026-12-07",
-      "openings": 18,
-      "intensity": 33.0,
+      "date": "2026-12-14",
+      "openings": 16,
+      "intensity": 33.7,
       "lat": null,
       "lon": null,
       "state": null,
       "projects": [
         {
           "project": "Unclassified data center",
-          "openings": 18
+          "openings": 16
         }
       ]
     },
     {
       "market": "Northern Virginia / DC",
-      "date": "2026-12-07",
-      "openings": 288,
-      "intensity": 31.6,
+      "date": "2026-12-14",
+      "openings": 243,
+      "intensity": 30.3,
       "lat": 38.96,
       "lon": -77.48,
       "state": "VA",
       "projects": [
         {
           "project": "Unclassified data center",
-          "openings": 275
+          "openings": 221
         },
         {
           "project": "QTS",
           "openings": 13
+        },
+        {
+          "project": "Google",
+          "openings": 5
+        },
+        {
+          "project": "EdgeCore",
+          "openings": 4
         }
       ]
     },
     {
-      "market": "Reno",
-      "date": "2026-12-07",
-      "openings": 19,
-      "intensity": 29.4,
-      "lat": 39.5296,
-      "lon": -119.8138,
-      "state": "NV",
+      "market": "Columbus\u2013New Albany",
+      "date": "2026-12-14",
+      "openings": 14,
+      "intensity": 28.8,
+      "lat": 40.0812,
+      "lon": -82.8088,
+      "state": "OH",
       "projects": [
         {
-          "project": "EdgeCore",
-          "openings": 10
-        },
-        {
-          "project": "Bighorn Data Center",
-          "openings": 8
-        },
-        {
           "project": "Unclassified data center",
-          "openings": 1
+          "openings": 14
         }
       ]
     },
     {
       "market": "Baltimore\u2013Frederick",
-      "date": "2026-12-07",
-      "openings": 16,
-      "intensity": 24.6,
+      "date": "2026-12-14",
+      "openings": 7,
+      "intensity": 20.8,
       "lat": 39.4143,
       "lon": -77.4105,
       "state": "MD",
       "projects": [
         {
           "project": "Aligned",
-          "openings": 14
-        },
-        {
-          "project": "Unclassified data center",
-          "openings": 2
-        }
-      ]
-    },
-    {
-      "market": "El Paso\u2013Santa Teresa",
-      "date": "2026-11-02",
-      "openings": 2,
-      "intensity": 21.0,
-      "lat": 31.8559,
-      "lon": -106.6389,
-      "state": "TX/NM",
-      "projects": [
-        {
-          "project": "Meta El Paso",
-          "openings": 2
-        }
-      ]
-    },
-    {
-      "market": "Salt Lake City",
-      "date": "2026-12-07",
-      "openings": 1,
-      "intensity": 16.9,
-      "lat": 40.7608,
-      "lon": -111.891,
-      "state": "UT",
-      "projects": [
-        {
-          "project": "QTS",
-          "openings": 1
+          "openings": 7
         }
       ]
     },
@@ -383,7 +403,7 @@
     },
     {
       "market": "Boise",
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "openings": 0,
       "intensity": 0.0,
       "lat": 43.615,
@@ -398,7 +418,7 @@
     },
     {
       "market": "Fargo\u2013Harwood",
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "openings": 0,
       "intensity": 0.0,
       "lat": 46.98,
@@ -428,7 +448,7 @@
     },
     {
       "market": "Newark\u2013New Albany",
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "openings": 0,
       "intensity": 0.0,
       "lat": 40.0581,
@@ -442,8 +462,23 @@
       ]
     },
     {
+      "market": "Salt Lake City",
+      "date": "2026-12-14",
+      "openings": 0,
+      "intensity": 0.0,
+      "lat": 40.7608,
+      "lon": -111.891,
+      "state": "UT",
+      "projects": [
+        {
+          "project": "No explicit DC calls",
+          "openings": 0
+        }
+      ]
+    },
+    {
       "market": "Toledo\u2013Bowling Green",
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "openings": 0,
       "intensity": 0.0,
       "lat": 41.3748,
@@ -519,6 +554,18 @@
       "intensity": 38.5
     },
     {
+      "market": "Albuquerque / Rio Rancho",
+      "date": "2026-12-14",
+      "openings": 31,
+      "intensity": 37.5
+    },
+    {
+      "market": "Amarillo, Tx",
+      "date": "2026-12-14",
+      "openings": 30,
+      "intensity": 36.3
+    },
+    {
       "market": "Atlanta",
       "date": "2026-08-31",
       "openings": 176,
@@ -591,6 +638,12 @@
       "intensity": 43.8
     },
     {
+      "market": "Atlanta",
+      "date": "2026-12-14",
+      "openings": 309,
+      "intensity": 42.4
+    },
+    {
       "market": "Austin, Tx",
       "date": "2026-10-05",
       "openings": 1,
@@ -639,6 +692,12 @@
       "intensity": 33.0
     },
     {
+      "market": "Austin, Tx",
+      "date": "2026-12-14",
+      "openings": 16,
+      "intensity": 33.7
+    },
+    {
       "market": "Baltimore\u2013Frederick",
       "date": "2026-09-21",
       "openings": 0,
@@ -685,6 +744,12 @@
       "date": "2026-12-07",
       "openings": 16,
       "intensity": 24.6
+    },
+    {
+      "market": "Baltimore\u2013Frederick",
+      "date": "2026-12-14",
+      "openings": 7,
+      "intensity": 20.8
     },
     {
       "market": "Boise",
@@ -755,6 +820,12 @@
     {
       "market": "Boise",
       "date": "2026-12-07",
+      "openings": 0,
+      "intensity": 0.0
+    },
+    {
+      "market": "Boise",
+      "date": "2026-12-14",
       "openings": 0,
       "intensity": 0.0
     },
@@ -831,6 +902,12 @@
       "intensity": 39.8
     },
     {
+      "market": "Cedar Rapids",
+      "date": "2026-12-14",
+      "openings": 25,
+      "intensity": 41.8
+    },
+    {
       "market": "Columbus\u2013New Albany",
       "date": "2026-08-31",
       "openings": 2,
@@ -895,6 +972,12 @@
       "date": "2026-12-07",
       "openings": 21,
       "intensity": 41.5
+    },
+    {
+      "market": "Columbus\u2013New Albany",
+      "date": "2026-12-14",
+      "openings": 14,
+      "intensity": 28.8
     },
     {
       "market": "Dallas\u2013Fort Worth",
@@ -981,6 +1064,12 @@
       "intensity": 49.0
     },
     {
+      "market": "Dallas\u2013Fort Worth",
+      "date": "2026-12-14",
+      "openings": 87,
+      "intensity": 38.8
+    },
+    {
       "market": "Denver, Co",
       "date": "2026-10-19",
       "openings": 1,
@@ -1059,6 +1148,12 @@
       "intensity": 35.0
     },
     {
+      "market": "Des Moines\u2013Altoona",
+      "date": "2026-12-14",
+      "openings": 20,
+      "intensity": 34.4
+    },
+    {
       "market": "El Paso\u2013Santa Teresa",
       "date": "2026-08-31",
       "openings": 34,
@@ -1105,6 +1200,12 @@
       "date": "2026-11-02",
       "openings": 2,
       "intensity": 21.0
+    },
+    {
+      "market": "El Paso\u2013Santa Teresa",
+      "date": "2026-12-14",
+      "openings": 9,
+      "intensity": 69.7
     },
     {
       "market": "Fargo\u2013Harwood",
@@ -1175,6 +1276,12 @@
     {
       "market": "Fargo\u2013Harwood",
       "date": "2026-12-07",
+      "openings": 0,
+      "intensity": 0.0
+    },
+    {
+      "market": "Fargo\u2013Harwood",
+      "date": "2026-12-14",
       "openings": 0,
       "intensity": 0.0
     },
@@ -1291,6 +1398,12 @@
       "date": "2026-12-07",
       "openings": 70,
       "intensity": 60.0
+    },
+    {
+      "market": "Indianapolis\u2013Mooresville",
+      "date": "2026-12-14",
+      "openings": 33,
+      "intensity": 52.4
     },
     {
       "market": "Kansas City",
@@ -1761,6 +1874,12 @@
       "intensity": 37.4
     },
     {
+      "market": "Milwaukee / SE Wisconsin",
+      "date": "2026-12-14",
+      "openings": 103,
+      "intensity": 37.6
+    },
+    {
       "market": "Nashville, Tn",
       "date": "2026-11-02",
       "openings": 9,
@@ -1841,6 +1960,12 @@
     {
       "market": "Newark\u2013New Albany",
       "date": "2026-12-07",
+      "openings": 0,
+      "intensity": 0.0
+    },
+    {
+      "market": "Newark\u2013New Albany",
+      "date": "2026-12-14",
       "openings": 0,
       "intensity": 0.0
     },
@@ -1929,6 +2054,12 @@
       "intensity": 31.6
     },
     {
+      "market": "Northern Virginia / DC",
+      "date": "2026-12-14",
+      "openings": 243,
+      "intensity": 30.3
+    },
+    {
       "market": "Racine / SE Wisconsin",
       "date": "2026-08-31",
       "openings": 58,
@@ -1997,6 +2128,12 @@
     {
       "market": "Racine / SE Wisconsin",
       "date": "2026-12-07",
+      "openings": 90,
+      "intensity": 40.5
+    },
+    {
+      "market": "Racine / SE Wisconsin",
+      "date": "2026-12-14",
       "openings": 90,
       "intensity": 40.5
     },
@@ -2073,6 +2210,12 @@
       "intensity": 29.4
     },
     {
+      "market": "Reno",
+      "date": "2026-12-14",
+      "openings": 24,
+      "intensity": 45.2
+    },
+    {
       "market": "Salt Lake City",
       "date": "2026-08-31",
       "openings": 14,
@@ -2137,6 +2280,12 @@
       "date": "2026-12-07",
       "openings": 1,
       "intensity": 16.9
+    },
+    {
+      "market": "Salt Lake City",
+      "date": "2026-12-14",
+      "openings": 0,
+      "intensity": 0.0
     },
     {
       "market": "South Bend, In",
@@ -2227,9 +2376,187 @@
       "date": "2026-12-07",
       "openings": 0,
       "intensity": 0.0
+    },
+    {
+      "market": "Toledo\u2013Bowling Green",
+      "date": "2026-12-14",
+      "openings": 0,
+      "intensity": 0.0
     }
   ],
   "changes": [
+    {
+      "market": "El Paso\u2013Santa Teresa",
+      "from_date": "2026-11-02",
+      "to_date": "2026-12-14",
+      "from_openings": 2,
+      "to_openings": 9,
+      "change_openings": 7,
+      "change_pct": 350.0,
+      "from_intensity": 21.0,
+      "to_intensity": 69.7,
+      "change_intensity": 48.7,
+      "projects": [
+        {
+          "project": "Meta El Paso",
+          "from_openings": 2,
+          "to_openings": 9,
+          "change_openings": 7
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            50.0
+          ],
+          "base_hourly": [
+            40.0
+          ],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        },
+        "to": {
+          "weekly_hours": [
+            56.7
+          ],
+          "base_hourly": [
+            50.0
+          ],
+          "incentive_hourly": [
+            20.0
+          ],
+          "per_diem_daily": [],
+          "ot_multiplier": [
+            2.0
+          ]
+        }
+      }
+    },
+    {
+      "market": "Salt Lake City",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 1,
+      "to_openings": 0,
+      "change_openings": -1,
+      "change_pct": -100.0,
+      "from_intensity": 16.9,
+      "to_intensity": 0.0,
+      "change_intensity": -16.9,
+      "projects": [
+        {
+          "project": "QTS",
+          "from_openings": 1,
+          "to_openings": 0,
+          "change_openings": -1
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            50.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        },
+        "to": {
+          "weekly_hours": [],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
+      "market": "Baltimore\u2013Frederick",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 16,
+      "to_openings": 7,
+      "change_openings": -9,
+      "change_pct": -56.2,
+      "from_intensity": 24.6,
+      "to_intensity": 20.8,
+      "change_intensity": -3.8,
+      "projects": [
+        {
+          "project": "Aligned",
+          "from_openings": 14,
+          "to_openings": 7,
+          "change_openings": -7
+        },
+        {
+          "project": "Unclassified data center",
+          "from_openings": 2,
+          "to_openings": 0,
+          "change_openings": -2
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        },
+        "to": {
+          "weekly_hours": [],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
+      "market": "Indianapolis\u2013Mooresville",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 70,
+      "to_openings": 33,
+      "change_openings": -37,
+      "change_pct": -52.9,
+      "from_intensity": 60.0,
+      "to_intensity": 52.4,
+      "change_intensity": -7.6,
+      "projects": [
+        {
+          "project": "Google",
+          "from_openings": 70,
+          "to_openings": 33,
+          "change_openings": -37
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            50.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": [
+            2.0
+          ]
+        },
+        "to": {
+          "weekly_hours": [
+            50.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": [
+            2.0
+          ]
+        }
+      }
+    },
     {
       "market": "Kansas City",
       "from_date": "2026-12-11",
@@ -2272,33 +2599,31 @@
       }
     },
     {
-      "market": "Dallas\u2013Fort Worth",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 28,
-      "to_openings": 71,
-      "change_openings": 43,
-      "change_pct": 153.6,
-      "from_intensity": 42.1,
-      "to_intensity": 49.0,
-      "change_intensity": 6.9,
+      "market": "Columbus\u2013New Albany",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 21,
+      "to_openings": 14,
+      "change_openings": -7,
+      "change_pct": -33.3,
+      "from_intensity": 41.5,
+      "to_intensity": 28.8,
+      "change_intensity": -12.7,
       "projects": [
         {
-          "project": "QTS",
-          "from_openings": 28,
-          "to_openings": 71,
-          "change_openings": 43
+          "project": "Unclassified data center",
+          "from_openings": 21,
+          "to_openings": 14,
+          "change_openings": -7
         }
       ],
       "conditions": {
         "from": {
           "weekly_hours": [
-            48.0,
-            50.0
+            40.0,
+            84.0
           ],
-          "base_hourly": [
-            40.65
-          ],
+          "base_hourly": [],
           "incentive_hourly": [],
           "per_diem_daily": [],
           "ot_multiplier": [
@@ -2306,6 +2631,117 @@
           ]
         },
         "to": {
+          "weekly_hours": [
+            40.0,
+            56.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
+      "market": "Reno",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 19,
+      "to_openings": 24,
+      "change_openings": 5,
+      "change_pct": 26.3,
+      "from_intensity": 29.4,
+      "to_intensity": 45.2,
+      "change_intensity": 15.8,
+      "projects": [
+        {
+          "project": "EdgeCore",
+          "from_openings": 10,
+          "to_openings": 20,
+          "change_openings": 10
+        },
+        {
+          "project": "Bighorn Data Center",
+          "from_openings": 8,
+          "to_openings": 2,
+          "change_openings": -6
+        },
+        {
+          "project": "Vantage",
+          "from_openings": 0,
+          "to_openings": 1,
+          "change_openings": 1
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            50.0
+          ],
+          "base_hourly": [
+            10.0
+          ],
+          "incentive_hourly": [
+            10.0
+          ],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        },
+        "to": {
+          "weekly_hours": [
+            50.0,
+            60.0
+          ],
+          "base_hourly": [
+            10.0
+          ],
+          "incentive_hourly": [
+            10.0
+          ],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
+      "market": "Dallas\u2013Fort Worth",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 71,
+      "to_openings": 87,
+      "change_openings": 16,
+      "change_pct": 22.5,
+      "from_intensity": 49.0,
+      "to_intensity": 38.8,
+      "change_intensity": -10.2,
+      "projects": [
+        {
+          "project": "QTS",
+          "from_openings": 71,
+          "to_openings": 48,
+          "change_openings": -23
+        },
+        {
+          "project": "DataBank",
+          "from_openings": 0,
+          "to_openings": 15,
+          "change_openings": 15
+        },
+        {
+          "project": "Stream Data Centers",
+          "from_openings": 0,
+          "to_openings": 14,
+          "change_openings": 14
+        },
+        {
+          "project": "Aligned",
+          "from_openings": 0,
+          "to_openings": 10,
+          "change_openings": 10
+        }
+      ],
+      "conditions": {
+        "from": {
           "weekly_hours": [
             40.0,
             48.0,
@@ -2319,46 +2755,176 @@
           "ot_multiplier": [
             2.0
           ]
+        },
+        "to": {
+          "weekly_hours": [
+            36.0,
+            40.0,
+            48.0,
+            50.0,
+            84.0
+          ],
+          "base_hourly": [
+            42.15
+          ],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": [
+            2.0
+          ]
         }
       }
     },
     {
-      "market": "Fargo\u2013Harwood",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 2,
-      "to_openings": 0,
-      "change_openings": -2,
-      "change_pct": -100.0,
-      "from_intensity": 36.0,
-      "to_intensity": 0.0,
-      "change_intensity": -36.0,
+      "market": "Northern Virginia / DC",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 288,
+      "to_openings": 243,
+      "change_openings": -45,
+      "change_pct": -15.6,
+      "from_intensity": 31.6,
+      "to_intensity": 30.3,
+      "change_intensity": -1.3,
       "projects": [
         {
           "project": "Unclassified data center",
-          "from_openings": 2,
-          "to_openings": 0,
-          "change_openings": -2
+          "from_openings": 275,
+          "to_openings": 221,
+          "change_openings": -54
+        },
+        {
+          "project": "Google",
+          "from_openings": 0,
+          "to_openings": 5,
+          "change_openings": 5
+        },
+        {
+          "project": "EdgeCore",
+          "from_openings": 0,
+          "to_openings": 4,
+          "change_openings": 4
         }
       ],
       "conditions": {
         "from": {
           "weekly_hours": [
+            24.0,
+            40.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": [
+            2.0
+          ]
+        },
+        "to": {
+          "weekly_hours": [
+            40.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
+      "market": "Albuquerque / Rio Rancho",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 27,
+      "to_openings": 31,
+      "change_openings": 4,
+      "change_pct": 14.8,
+      "from_intensity": 38.5,
+      "to_intensity": 37.5,
+      "change_intensity": -1.0,
+      "projects": [
+        {
+          "project": "Meta / Facebook",
+          "from_openings": 27,
+          "to_openings": 31,
+          "change_openings": 4
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            50.0,
             60.0
           ],
-          "base_hourly": [
-            44.8
-          ],
+          "base_hourly": [],
           "incentive_hourly": [],
-          "per_diem_daily": [
-            100.0
-          ],
+          "per_diem_daily": [],
           "ot_multiplier": []
         },
         "to": {
-          "weekly_hours": [],
+          "weekly_hours": [
+            50.0,
+            60.0
+          ],
           "base_hourly": [],
           "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
+      "market": "Cedar Rapids",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 22,
+      "to_openings": 25,
+      "change_openings": 3,
+      "change_pct": 13.6,
+      "from_intensity": 39.8,
+      "to_intensity": 41.8,
+      "change_intensity": 2.0,
+      "projects": [
+        {
+          "project": "EWD Data Center",
+          "from_openings": 7,
+          "to_openings": 9,
+          "change_openings": 2
+        },
+        {
+          "project": "QTS",
+          "from_openings": 15,
+          "to_openings": 16,
+          "change_openings": 1
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            40.0,
+            50.0,
+            60.0
+          ],
+          "base_hourly": [
+            10.0
+          ],
+          "incentive_hourly": [
+            10.0
+          ],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        },
+        "to": {
+          "weekly_hours": [
+            40.0,
+            50.0,
+            60.0
+          ],
+          "base_hourly": [
+            10.0
+          ],
+          "incentive_hourly": [
+            10.0
+          ],
           "per_diem_daily": [],
           "ot_multiplier": []
         }
@@ -2366,152 +2932,43 @@
     },
     {
       "market": "Austin, Tx",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 11,
-      "to_openings": 18,
-      "change_openings": 7,
-      "change_pct": 63.6,
-      "from_intensity": 27.7,
-      "to_intensity": 33.0,
-      "change_intensity": 5.3,
-      "projects": [
-        {
-          "project": "Unclassified data center",
-          "from_openings": 11,
-          "to_openings": 18,
-          "change_openings": 7
-        }
-      ],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            48.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [
-            2.0
-          ],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            48.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [
-            2.0
-          ],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        }
-      }
-    },
-    {
-      "market": "Reno",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 44,
-      "to_openings": 19,
-      "change_openings": -25,
-      "change_pct": -56.8,
-      "from_intensity": 30.8,
-      "to_intensity": 29.4,
-      "change_intensity": -1.4,
-      "projects": [
-        {
-          "project": "Unclassified data center",
-          "from_openings": 16,
-          "to_openings": 1,
-          "change_openings": -15
-        },
-        {
-          "project": "EdgeCore",
-          "from_openings": 19,
-          "to_openings": 10,
-          "change_openings": -9
-        },
-        {
-          "project": "Vantage",
-          "from_openings": 2,
-          "to_openings": 0,
-          "change_openings": -2
-        },
-        {
-          "project": "Bighorn Data Center",
-          "from_openings": 7,
-          "to_openings": 8,
-          "change_openings": 1
-        }
-      ],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [
-            10.0,
-            57.39
-          ],
-          "incentive_hourly": [
-            10.0
-          ],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [
-            10.0
-          ],
-          "incentive_hourly": [
-            10.0
-          ],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        }
-      }
-    },
-    {
-      "market": "Baltimore\u2013Frederick",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 34,
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 18,
       "to_openings": 16,
-      "change_openings": -18,
-      "change_pct": -52.9,
-      "from_intensity": 23.0,
-      "to_intensity": 24.6,
-      "change_intensity": 1.6,
+      "change_openings": -2,
+      "change_pct": -11.1,
+      "from_intensity": 33.0,
+      "to_intensity": 33.7,
+      "change_intensity": 0.7,
       "projects": [
         {
           "project": "Unclassified data center",
-          "from_openings": 15,
-          "to_openings": 2,
-          "change_openings": -13
-        },
-        {
-          "project": "Aligned",
-          "from_openings": 19,
-          "to_openings": 14,
-          "change_openings": -5
+          "from_openings": 18,
+          "to_openings": 16,
+          "change_openings": -2
         }
       ],
       "conditions": {
         "from": {
-          "weekly_hours": [],
+          "weekly_hours": [
+            48.0
+          ],
           "base_hourly": [],
-          "incentive_hourly": [],
+          "incentive_hourly": [
+            2.0
+          ],
           "per_diem_daily": [],
           "ot_multiplier": []
         },
         "to": {
-          "weekly_hours": [],
+          "weekly_hours": [
+            48.0
+          ],
           "base_hourly": [],
-          "incentive_hourly": [],
+          "incentive_hourly": [
+            2.0
+          ],
           "per_diem_daily": [],
           "ot_multiplier": []
         }
@@ -2519,224 +2976,27 @@
     },
     {
       "market": "Des Moines\u2013Altoona",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 32,
-      "to_openings": 22,
-      "change_openings": -10,
-      "change_pct": -31.2,
-      "from_intensity": 38.4,
-      "to_intensity": 35.0,
-      "change_intensity": -3.4,
-      "projects": [
-        {
-          "project": "Unclassified data center",
-          "from_openings": 32,
-          "to_openings": 22,
-          "change_openings": -10
-        }
-      ],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        }
-      }
-    },
-    {
-      "market": "Indianapolis\u2013Mooresville",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 90,
-      "to_openings": 70,
-      "change_openings": -20,
-      "change_pct": -22.2,
-      "from_intensity": 60.0,
-      "to_intensity": 60.0,
-      "change_intensity": 0.0,
-      "projects": [
-        {
-          "project": "Google",
-          "from_openings": 90,
-          "to_openings": 70,
-          "change_openings": -20
-        }
-      ],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": [
-            2.0
-          ]
-        },
-        "to": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": [
-            2.0
-          ]
-        }
-      }
-    },
-    {
-      "market": "Cedar Rapids",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 28,
-      "to_openings": 22,
-      "change_openings": -6,
-      "change_pct": -21.4,
-      "from_intensity": 41.9,
-      "to_intensity": 39.8,
-      "change_intensity": -2.1,
-      "projects": [
-        {
-          "project": "EWD Data Center",
-          "from_openings": 13,
-          "to_openings": 7,
-          "change_openings": -6
-        }
-      ],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            40.0,
-            50.0,
-            60.0
-          ],
-          "base_hourly": [
-            10.0
-          ],
-          "incentive_hourly": [
-            10.0
-          ],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            40.0,
-            50.0,
-            60.0
-          ],
-          "base_hourly": [
-            10.0
-          ],
-          "incentive_hourly": [
-            10.0
-          ],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        }
-      }
-    },
-    {
-      "market": "Northern Virginia / DC",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 318,
-      "to_openings": 288,
-      "change_openings": -30,
-      "change_pct": -9.4,
-      "from_intensity": 32.2,
-      "to_intensity": 31.6,
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 22,
+      "to_openings": 20,
+      "change_openings": -2,
+      "change_pct": -9.1,
+      "from_intensity": 35.0,
+      "to_intensity": 34.4,
       "change_intensity": -0.6,
       "projects": [
         {
           "project": "Unclassified data center",
-          "from_openings": 295,
-          "to_openings": 275,
-          "change_openings": -20
-        },
-        {
-          "project": "DataBank",
-          "from_openings": 8,
-          "to_openings": 0,
-          "change_openings": -8
-        },
-        {
-          "project": "QTS",
-          "from_openings": 15,
-          "to_openings": 13,
+          "from_openings": 22,
+          "to_openings": 20,
           "change_openings": -2
         }
       ],
       "conditions": {
         "from": {
           "weekly_hours": [
-            24.0,
-            40.0
-          ],
-          "base_hourly": [
-            8.0
-          ],
-          "incentive_hourly": [
-            8.0
-          ],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            24.0,
-            40.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": [
-            2.0
-          ]
-        }
-      }
-    },
-    {
-      "market": "Albuquerque / Rio Rancho",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 29,
-      "to_openings": 27,
-      "change_openings": -2,
-      "change_pct": -6.9,
-      "from_intensity": 41.2,
-      "to_intensity": 38.5,
-      "change_intensity": -2.7,
-      "projects": [
-        {
-          "project": "Meta / Facebook",
-          "from_openings": 29,
-          "to_openings": 27,
-          "change_openings": -2
-        }
-      ],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            50.0,
-            60.0
+            50.0
           ],
           "base_hourly": [],
           "incentive_hourly": [],
@@ -2745,8 +3005,7 @@
         },
         "to": {
           "weekly_hours": [
-            50.0,
-            60.0
+            50.0
           ],
           "base_hourly": [],
           "incentive_hourly": [],
@@ -2757,45 +3016,45 @@
     },
     {
       "market": "Atlanta",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 293,
-      "to_openings": 284,
-      "change_openings": -9,
-      "change_pct": -3.1,
-      "from_intensity": 43.3,
-      "to_intensity": 43.8,
-      "change_intensity": 0.5,
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 284,
+      "to_openings": 309,
+      "change_openings": 25,
+      "change_pct": 8.8,
+      "from_intensity": 43.8,
+      "to_intensity": 42.4,
+      "change_intensity": -1.4,
       "projects": [
         {
-          "project": "DataBank",
-          "from_openings": 20,
-          "to_openings": 4,
-          "change_openings": -16
+          "project": "Equinix",
+          "from_openings": 15,
+          "to_openings": 23,
+          "change_openings": 8
+        },
+        {
+          "project": "Unclassified data center",
+          "from_openings": 2,
+          "to_openings": 10,
+          "change_openings": 8
         },
         {
           "project": "QTS",
-          "from_openings": 221,
-          "to_openings": 235,
-          "change_openings": 14
+          "from_openings": 235,
+          "to_openings": 241,
+          "change_openings": 6
         },
         {
           "project": "Switch",
-          "from_openings": 29,
-          "to_openings": 23,
-          "change_openings": -6
-        },
-        {
-          "project": "Equinix",
-          "from_openings": 20,
-          "to_openings": 15,
-          "change_openings": -5
+          "from_openings": 23,
+          "to_openings": 27,
+          "change_openings": 4
         },
         {
           "project": "Vantage",
-          "from_openings": 1,
-          "to_openings": 5,
-          "change_openings": 4
+          "from_openings": 5,
+          "to_openings": 4,
+          "change_openings": -1
         }
       ],
       "conditions": {
@@ -2829,21 +3088,21 @@
     },
     {
       "market": "Milwaukee / SE Wisconsin",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 101,
-      "to_openings": 104,
-      "change_openings": 3,
-      "change_pct": 3.0,
-      "from_intensity": 37.6,
-      "to_intensity": 37.4,
-      "change_intensity": -0.2,
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 104,
+      "to_openings": 103,
+      "change_openings": -1,
+      "change_pct": -1.0,
+      "from_intensity": 37.4,
+      "to_intensity": 37.6,
+      "change_intensity": 0.2,
       "projects": [
         {
           "project": "Port Washington Data Center",
-          "from_openings": 101,
-          "to_openings": 104,
-          "change_openings": 3
+          "from_openings": 104,
+          "to_openings": 103,
+          "change_openings": -1
         }
       ],
       "conditions": {
@@ -2862,7 +3121,6 @@
         },
         "to": {
           "weekly_hours": [
-            50.0,
             54.0,
             58.0
           ],
@@ -2877,8 +3135,8 @@
     },
     {
       "market": "Boise",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
       "from_openings": 0,
       "to_openings": 0,
       "change_openings": 0,
@@ -2905,24 +3163,17 @@
       }
     },
     {
-      "market": "Columbus\u2013New Albany",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
+      "market": "Fargo\u2013Harwood",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
       "from_openings": 0,
-      "to_openings": 21,
-      "change_openings": 21,
+      "to_openings": 0,
+      "change_openings": 0,
       "change_pct": null,
       "from_intensity": 0.0,
-      "to_intensity": 41.5,
-      "change_intensity": 41.5,
-      "projects": [
-        {
-          "project": "Unclassified data center",
-          "from_openings": 0,
-          "to_openings": 21,
-          "change_openings": 21
-        }
-      ],
+      "to_intensity": 0.0,
+      "change_intensity": 0.0,
+      "projects": [],
       "conditions": {
         "from": {
           "weekly_hours": [],
@@ -2932,23 +3183,18 @@
           "ot_multiplier": []
         },
         "to": {
-          "weekly_hours": [
-            40.0,
-            84.0
-          ],
+          "weekly_hours": [],
           "base_hourly": [],
           "incentive_hourly": [],
           "per_diem_daily": [],
-          "ot_multiplier": [
-            2.0
-          ]
+          "ot_multiplier": []
         }
       }
     },
     {
       "market": "Newark\u2013New Albany",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
       "from_openings": 0,
       "to_openings": 0,
       "change_openings": 0,
@@ -2976,8 +3222,8 @@
     },
     {
       "market": "Racine / SE Wisconsin",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
       "from_openings": 90,
       "to_openings": 90,
       "change_openings": 0,
@@ -3012,47 +3258,9 @@
       }
     },
     {
-      "market": "Salt Lake City",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 0,
-      "to_openings": 1,
-      "change_openings": 1,
-      "change_pct": null,
-      "from_intensity": 0.0,
-      "to_intensity": 16.9,
-      "change_intensity": 16.9,
-      "projects": [
-        {
-          "project": "QTS",
-          "from_openings": 0,
-          "to_openings": 1,
-          "change_openings": 1
-        }
-      ],
-      "conditions": {
-        "from": {
-          "weekly_hours": [],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        }
-      }
-    },
-    {
       "market": "Toledo\u2013Bowling Green",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
       "from_openings": 0,
       "to_openings": 0,
       "change_openings": 0,
@@ -3262,43 +3470,6 @@
           "ot_multiplier": []
         }
       }
-    },
-    {
-      "market": "El Paso\u2013Santa Teresa",
-      "from_date": "2026-10-26",
-      "to_date": "2026-11-02",
-      "from_openings": 2,
-      "to_openings": 2,
-      "change_openings": 0,
-      "change_pct": 0.0,
-      "from_intensity": 21.0,
-      "to_intensity": 21.0,
-      "change_intensity": 0.0,
-      "projects": [],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [
-            40.0
-          ],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [
-            40.0
-          ],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        }
-      }
     }
   ],
   "drops": [
@@ -3312,20 +3483,20 @@
       "flag": "Potential deceleration \u2014 verify direct local board / project phase"
     },
     {
-      "market": "Reno",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 44,
-      "to_openings": 19,
-      "change_pct": -56.8,
+      "market": "Baltimore\u2013Frederick",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 16,
+      "to_openings": 7,
+      "change_pct": -56.2,
       "flag": "Potential deceleration \u2014 verify direct local board / project phase"
     },
     {
-      "market": "Baltimore\u2013Frederick",
-      "from_date": "2026-11-30",
-      "to_date": "2026-12-07",
-      "from_openings": 34,
-      "to_openings": 16,
+      "market": "Indianapolis\u2013Mooresville",
+      "from_date": "2026-12-07",
+      "to_date": "2026-12-14",
+      "from_openings": 70,
+      "to_openings": 33,
       "change_pct": -52.9,
       "flag": "Potential deceleration \u2014 verify direct local board / project phase"
     }
