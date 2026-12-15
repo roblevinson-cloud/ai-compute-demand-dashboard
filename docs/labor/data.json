@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:58:59.305686+00:00",
+  "generated_at": "2026-12-15T13:53:40.649886+00:00",
   "source": "https://where2bro.com/hot-spots/",
   "methodology": {
     "scope": "Explicitly identifiable data-center-related electrician calls only; conservative by design.",
@@ -134,21 +134,6 @@
       ]
     },
     {
-      "market": "Kansas City",
-      "date": "2026-12-14",
-      "openings": 33,
-      "intensity": 42.3,
-      "lat": 39.0997,
-      "lon": -94.5786,
-      "state": "MO",
-      "projects": [
-        {
-          "project": "Google",
-          "openings": 33
-        }
-      ]
-    },
-    {
       "market": "Cedar Rapids",
       "date": "2026-12-14",
       "openings": 25,
@@ -221,6 +206,21 @@
         {
           "project": "Aligned",
           "openings": 10
+        }
+      ]
+    },
+    {
+      "market": "Kansas City",
+      "date": "2026-12-15",
+      "openings": 22,
+      "intensity": 38.4,
+      "lat": 39.0997,
+      "lon": -94.5786,
+      "state": "MO",
+      "projects": [
+        {
+          "project": "Google",
+          "openings": 22
         }
       ]
     },
@@ -1754,6 +1754,12 @@
       "intensity": 42.3
     },
     {
+      "market": "Kansas City",
+      "date": "2026-12-15",
+      "openings": 22,
+      "intensity": 38.4
+    },
+    {
       "market": "Lincoln, Ne",
       "date": "2026-12-07",
       "openings": 4,
@@ -2386,6 +2392,48 @@
   ],
   "changes": [
     {
+      "market": "Kansas City",
+      "from_date": "2026-12-14",
+      "to_date": "2026-12-15",
+      "from_openings": 33,
+      "to_openings": 22,
+      "change_openings": -11,
+      "change_pct": -33.3,
+      "from_intensity": 42.3,
+      "to_intensity": 38.4,
+      "change_intensity": -3.9,
+      "projects": [
+        {
+          "project": "Google",
+          "from_openings": 33,
+          "to_openings": 22,
+          "change_openings": -11
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            50.0,
+            58.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        },
+        "to": {
+          "weekly_hours": [
+            50.0,
+            58.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
       "market": "El Paso\u2013Santa Teresa",
       "from_date": "2026-11-02",
       "to_date": "2026-12-14",
@@ -2554,47 +2602,6 @@
           "ot_multiplier": [
             2.0
           ]
-        }
-      }
-    },
-    {
-      "market": "Kansas City",
-      "from_date": "2026-12-11",
-      "to_date": "2026-12-14",
-      "from_openings": 23,
-      "to_openings": 33,
-      "change_openings": 10,
-      "change_pct": 43.5,
-      "from_intensity": 49.8,
-      "to_intensity": 42.3,
-      "change_intensity": -7.5,
-      "projects": [
-        {
-          "project": "Google",
-          "from_openings": 23,
-          "to_openings": 33,
-          "change_openings": 10
-        }
-      ],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            58.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            50.0,
-            58.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
         }
       }
     },
