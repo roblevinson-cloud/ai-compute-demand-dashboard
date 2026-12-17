@@ -1,6 +1,19 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-17",
   "items": [
+    {
+      "date": "2026-12-17",
+      "source": "Data Center Dynamics",
+      "tag": "CONSTRUCTION / PROJECT BEIGNET",
+      "headline": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
+      "url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
+      "matched_project": "Project Beignet",
+      "match_score": 5,
+      "match_terms": [
+        "richland parish",
+        "meta"
+      ]
+    },
     {
       "date": "2026-12-11",
       "source": "Data Center Dynamics",
