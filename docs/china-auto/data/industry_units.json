@@ -1,6 +1,6 @@
 {
   "source": "CPCA monthly market releases published by CADA",
-  "retrieved_at": "2026-12-18",
+  "retrieved_at": "2026-12-19",
   "scope": "Passenger vehicles including complete vehicles and CKD kits; not the HS 8703 customs population. Original monthly releases; later revisions can change published YoY rates.",
   "records": [
     {
@@ -165,6 +165,6 @@
       "url": "https://www.cada.cn/Trends/info_91_10605.html"
     }
   ],
-  "last_attempt_utc": "2026-12-18T17:46:55.391985+00:00",
+  "last_attempt_utc": "2026-12-19T17:11:49.696271+00:00",
   "refresh_errors": []
 }
