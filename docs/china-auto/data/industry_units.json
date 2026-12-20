@@ -165,6 +165,22 @@
       "url": "https://www.cada.cn/Trends/info_91_10605.html"
     }
   ],
-  "last_attempt_utc": "2026-12-19T17:11:49.696271+00:00",
-  "refresh_errors": []
+  "last_attempt_utc": "2026-12-20T17:24:38.504358+00:00",
+  "refresh_errors": [
+    {
+      "period": "2026-09",
+      "url": "https://www.cada.cn/Trends/info_91_10580.html",
+      "error": "2026-09: precise monthly passenger-export phrase not found"
+    },
+    {
+      "period": "2026-10",
+      "url": "https://www.cada.cn/Trends/info_91_10597.html",
+      "error": "2026-10: precise monthly passenger-export phrase not found"
+    },
+    {
+      "period": "2026-11",
+      "url": "https://www.cada.cn/Trends/info_91_10605.html",
+      "error": "2026-11: precise monthly passenger-export phrase not found"
+    }
+  ]
 }
