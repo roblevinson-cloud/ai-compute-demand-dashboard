@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:18:44.523088+00:00",
+  "generated_at": "2026-12-21T15:11:40.027780+00:00",
   "source": "https://where2bro.com/hot-spots/",
   "methodology": {
     "scope": "Explicitly identifiable data-center-related electrician calls only; conservative by design.",
@@ -59,15 +59,19 @@
     {
       "market": "Indianapolis\u2013Mooresville",
       "date": "2026-12-21",
-      "openings": 33,
-      "intensity": 52.4,
+      "openings": 24,
+      "intensity": 48.0,
       "lat": 39.6128,
       "lon": -86.3742,
       "state": "IN",
       "projects": [
         {
           "project": "Google",
-          "openings": 33
+          "openings": 20
+        },
+        {
+          "project": "Meta",
+          "openings": 4
         }
       ]
     },
@@ -152,21 +156,6 @@
       ]
     },
     {
-      "market": "Milwaukee / SE Wisconsin",
-      "date": "2026-12-21",
-      "openings": 103,
-      "intensity": 37.6,
-      "lat": 43.0389,
-      "lon": -87.9065,
-      "state": "WI",
-      "projects": [
-        {
-          "project": "Port Washington Data Center",
-          "openings": 103
-        }
-      ]
-    },
-    {
       "market": "Dallas\u2013Fort Worth",
       "date": "2026-12-21",
       "openings": 78,
@@ -190,6 +179,21 @@
         {
           "project": "Stream Data Centers",
           "openings": 1
+        }
+      ]
+    },
+    {
+      "market": "Milwaukee / SE Wisconsin",
+      "date": "2026-12-21",
+      "openings": 116,
+      "intensity": 36.6,
+      "lat": 43.0389,
+      "lon": -87.9065,
+      "state": "WI",
+      "projects": [
+        {
+          "project": "Port Washington Data Center",
+          "openings": 116
         }
       ]
     },
@@ -1470,8 +1474,8 @@
     {
       "market": "Indianapolis\u2013Mooresville",
       "date": "2026-12-21",
-      "openings": 33,
-      "intensity": 52.4
+      "openings": 24,
+      "intensity": 48.0
     },
     {
       "market": "Kansas City",
@@ -1974,8 +1978,8 @@
     {
       "market": "Milwaukee / SE Wisconsin",
       "date": "2026-12-21",
-      "openings": 103,
-      "intensity": 37.6
+      "openings": 116,
+      "intensity": 36.6
     },
     {
       "market": "Nashville, Tn",
@@ -2725,6 +2729,56 @@
       }
     },
     {
+      "market": "Indianapolis\u2013Mooresville",
+      "from_date": "2026-12-14",
+      "to_date": "2026-12-21",
+      "from_openings": 33,
+      "to_openings": 24,
+      "change_openings": -9,
+      "change_pct": -27.3,
+      "from_intensity": 52.4,
+      "to_intensity": 48.0,
+      "change_intensity": -4.4,
+      "projects": [
+        {
+          "project": "Google",
+          "from_openings": 33,
+          "to_openings": 20,
+          "change_openings": -13
+        },
+        {
+          "project": "Meta",
+          "from_openings": 0,
+          "to_openings": 4,
+          "change_openings": 4
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            50.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": [
+            2.0
+          ]
+        },
+        "to": {
+          "weekly_hours": [
+            50.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": [
+            2.0
+          ]
+        }
+      }
+    },
+    {
       "market": "Racine / SE Wisconsin",
       "from_date": "2026-12-14",
       "to_date": "2026-12-21",
@@ -2804,6 +2858,53 @@
         "to": {
           "weekly_hours": [],
           "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
+      "market": "Milwaukee / SE Wisconsin",
+      "from_date": "2026-12-14",
+      "to_date": "2026-12-21",
+      "from_openings": 103,
+      "to_openings": 116,
+      "change_openings": 13,
+      "change_pct": 12.6,
+      "from_intensity": 37.6,
+      "to_intensity": 36.6,
+      "change_intensity": -1.0,
+      "projects": [
+        {
+          "project": "Port Washington Data Center",
+          "from_openings": 103,
+          "to_openings": 116,
+          "change_openings": 13
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            54.0,
+            58.0
+          ],
+          "base_hourly": [
+            10.0
+          ],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        },
+        "to": {
+          "weekly_hours": [
+            50.0,
+            54.0,
+            58.0
+          ],
+          "base_hourly": [
+            10.0
+          ],
           "incentive_hourly": [],
           "per_diem_daily": [],
           "ot_multiplier": []
@@ -3187,82 +3288,6 @@
         "to": {
           "weekly_hours": [],
           "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        }
-      }
-    },
-    {
-      "market": "Indianapolis\u2013Mooresville",
-      "from_date": "2026-12-14",
-      "to_date": "2026-12-21",
-      "from_openings": 33,
-      "to_openings": 33,
-      "change_openings": 0,
-      "change_pct": 0.0,
-      "from_intensity": 52.4,
-      "to_intensity": 52.4,
-      "change_intensity": 0.0,
-      "projects": [],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": [
-            2.0
-          ]
-        },
-        "to": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": [
-            2.0
-          ]
-        }
-      }
-    },
-    {
-      "market": "Milwaukee / SE Wisconsin",
-      "from_date": "2026-12-14",
-      "to_date": "2026-12-21",
-      "from_openings": 103,
-      "to_openings": 103,
-      "change_openings": 0,
-      "change_pct": 0.0,
-      "from_intensity": 37.6,
-      "to_intensity": 37.6,
-      "change_intensity": 0.0,
-      "projects": [],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            54.0,
-            58.0
-          ],
-          "base_hourly": [
-            10.0
-          ],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            54.0,
-            58.0
-          ],
-          "base_hourly": [
-            10.0
-          ],
           "incentive_hourly": [],
           "per_diem_daily": [],
           "ot_multiplier": []
