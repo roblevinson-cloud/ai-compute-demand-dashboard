@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:11:40.027780+00:00",
+  "generated_at": "2026-12-22T00:31:05.567674+00:00",
   "source": "https://where2bro.com/hot-spots/",
   "methodology": {
     "scope": "Explicitly identifiable data-center-related electrician calls only; conservative by design.",
@@ -108,35 +108,35 @@
     {
       "market": "Atlanta",
       "date": "2026-12-21",
-      "openings": 309,
-      "intensity": 42.4,
+      "openings": 305,
+      "intensity": 42.3,
       "lat": 33.749,
       "lon": -84.388,
       "state": "GA",
       "projects": [
         {
           "project": "QTS",
-          "openings": 241
+          "openings": 250
         },
         {
           "project": "Switch",
-          "openings": 27
+          "openings": 23
         },
         {
           "project": "Equinix",
-          "openings": 23
+          "openings": 16
         },
         {
           "project": "Unclassified data center",
           "openings": 10
         },
         {
-          "project": "Vantage",
+          "project": "DataBank",
           "openings": 4
         },
         {
-          "project": "DataBank",
-          "openings": 4
+          "project": "Vantage",
+          "openings": 2
         }
       ]
     },
@@ -232,21 +232,6 @@
       ]
     },
     {
-      "market": "Kansas City",
-      "date": "2026-12-21",
-      "openings": 12,
-      "intensity": 35.6,
-      "lat": 39.0997,
-      "lon": -94.5786,
-      "state": "MO",
-      "projects": [
-        {
-          "project": "Google",
-          "openings": 12
-        }
-      ]
-    },
-    {
       "market": "Albuquerque / Rio Rancho",
       "date": "2026-12-21",
       "openings": 21,
@@ -300,6 +285,21 @@
         {
           "project": "Google",
           "openings": 1
+        }
+      ]
+    },
+    {
+      "market": "Kansas City",
+      "date": "2026-12-22",
+      "openings": 16,
+      "intensity": 33.2,
+      "lat": 39.0997,
+      "lon": -94.5786,
+      "state": "MO",
+      "projects": [
+        {
+          "project": "Google",
+          "openings": 16
         }
       ]
     },
@@ -658,8 +658,8 @@
     {
       "market": "Atlanta",
       "date": "2026-12-21",
-      "openings": 309,
-      "intensity": 42.4
+      "openings": 305,
+      "intensity": 42.3
     },
     {
       "market": "Austin, Tx",
@@ -1850,6 +1850,12 @@
       "intensity": 35.6
     },
     {
+      "market": "Kansas City",
+      "date": "2026-12-22",
+      "openings": 16,
+      "intensity": 33.2
+    },
+    {
       "market": "Lincoln, Ne",
       "date": "2026-12-07",
       "openings": 4,
@@ -2524,6 +2530,46 @@
   ],
   "changes": [
     {
+      "market": "Kansas City",
+      "from_date": "2026-12-21",
+      "to_date": "2026-12-22",
+      "from_openings": 12,
+      "to_openings": 16,
+      "change_openings": 4,
+      "change_pct": 33.3,
+      "from_intensity": 35.6,
+      "to_intensity": 33.2,
+      "change_intensity": -2.4,
+      "projects": [
+        {
+          "project": "Google",
+          "from_openings": 12,
+          "to_openings": 16,
+          "change_openings": 4
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            50.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        },
+        "to": {
+          "weekly_hours": [
+            50.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
       "market": "Columbus\u2013New Albany",
       "from_date": "2026-12-14",
       "to_date": "2026-12-21",
@@ -2991,46 +3037,6 @@
       }
     },
     {
-      "market": "Kansas City",
-      "from_date": "2026-12-18",
-      "to_date": "2026-12-21",
-      "from_openings": 13,
-      "to_openings": 12,
-      "change_openings": -1,
-      "change_pct": -7.7,
-      "from_intensity": 36.4,
-      "to_intensity": 35.6,
-      "change_intensity": -0.8,
-      "projects": [
-        {
-          "project": "Google",
-          "from_openings": 13,
-          "to_openings": 12,
-          "change_openings": -1
-        }
-      ],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            50.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        }
-      }
-    },
-    {
       "market": "Des Moines\u2013Altoona",
       "from_date": "2026-12-14",
       "to_date": "2026-12-21",
@@ -3162,13 +3168,38 @@
       "from_date": "2026-12-14",
       "to_date": "2026-12-21",
       "from_openings": 309,
-      "to_openings": 309,
-      "change_openings": 0,
-      "change_pct": 0.0,
+      "to_openings": 305,
+      "change_openings": -4,
+      "change_pct": -1.3,
       "from_intensity": 42.4,
-      "to_intensity": 42.4,
-      "change_intensity": 0.0,
-      "projects": [],
+      "to_intensity": 42.3,
+      "change_intensity": -0.1,
+      "projects": [
+        {
+          "project": "QTS",
+          "from_openings": 241,
+          "to_openings": 250,
+          "change_openings": 9
+        },
+        {
+          "project": "Equinix",
+          "from_openings": 23,
+          "to_openings": 16,
+          "change_openings": -7
+        },
+        {
+          "project": "Switch",
+          "from_openings": 27,
+          "to_openings": 23,
+          "change_openings": -4
+        },
+        {
+          "project": "Vantage",
+          "from_openings": 4,
+          "to_openings": 2,
+          "change_openings": -2
+        }
+      ],
       "conditions": {
         "from": {
           "weekly_hours": [
