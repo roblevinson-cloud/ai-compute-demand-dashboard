@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:14:18.642392+00:00",
+  "generated_at": "2026-12-28T22:24:40.971849+00:00",
   "source": "https://where2bro.com/hot-spots/",
   "methodology": {
     "scope": "Explicitly identifiable data-center-related electrician calls only; conservative by design.",
@@ -236,6 +236,21 @@
       ]
     },
     {
+      "market": "Kansas City",
+      "date": "2026-12-29",
+      "openings": 13,
+      "intensity": 34.6,
+      "lat": 39.0997,
+      "lon": -94.5786,
+      "state": "MO",
+      "projects": [
+        {
+          "project": "Google",
+          "openings": 13
+        }
+      ]
+    },
+    {
       "market": "South Bend, In",
       "date": "2026-09-08",
       "openings": 3,
@@ -247,21 +262,6 @@
         {
           "project": "Unclassified data center",
           "openings": 3
-        }
-      ]
-    },
-    {
-      "market": "Kansas City",
-      "date": "2026-12-28",
-      "openings": 12,
-      "intensity": 33.8,
-      "lat": 39.0997,
-      "lon": -94.5786,
-      "state": "MO",
-      "projects": [
-        {
-          "project": "Google",
-          "openings": 12
         }
       ]
     },
@@ -1948,6 +1948,12 @@
       "intensity": 33.8
     },
     {
+      "market": "Kansas City",
+      "date": "2026-12-29",
+      "openings": 13,
+      "intensity": 34.6
+    },
+    {
       "market": "Lincoln, Ne",
       "date": "2026-12-07",
       "openings": 4,
@@ -2664,6 +2670,48 @@
   ],
   "changes": [
     {
+      "market": "Kansas City",
+      "from_date": "2026-12-28",
+      "to_date": "2026-12-29",
+      "from_openings": 12,
+      "to_openings": 13,
+      "change_openings": 1,
+      "change_pct": 8.3,
+      "from_intensity": 33.8,
+      "to_intensity": 34.6,
+      "change_intensity": 0.8,
+      "projects": [
+        {
+          "project": "Google",
+          "from_openings": 12,
+          "to_openings": 13,
+          "change_openings": 1
+        }
+      ],
+      "conditions": {
+        "from": {
+          "weekly_hours": [
+            50.0,
+            56.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        },
+        "to": {
+          "weekly_hours": [
+            50.0,
+            56.0
+          ],
+          "base_hourly": [],
+          "incentive_hourly": [],
+          "per_diem_daily": [],
+          "ot_multiplier": []
+        }
+      }
+    },
+    {
       "market": "Columbus\u2013New Albany",
       "from_date": "2026-12-21",
       "to_date": "2026-12-28",
@@ -3094,48 +3142,6 @@
           "per_diem_daily": [
             125.0
           ],
-          "ot_multiplier": []
-        }
-      }
-    },
-    {
-      "market": "Kansas City",
-      "from_date": "2026-12-24",
-      "to_date": "2026-12-28",
-      "from_openings": 13,
-      "to_openings": 12,
-      "change_openings": -1,
-      "change_pct": -7.7,
-      "from_intensity": 34.6,
-      "to_intensity": 33.8,
-      "change_intensity": -0.8,
-      "projects": [
-        {
-          "project": "Google",
-          "from_openings": 13,
-          "to_openings": 12,
-          "change_openings": -1
-        }
-      ],
-      "conditions": {
-        "from": {
-          "weekly_hours": [
-            50.0,
-            56.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
-          "ot_multiplier": []
-        },
-        "to": {
-          "weekly_hours": [
-            50.0,
-            56.0
-          ],
-          "base_hourly": [],
-          "incentive_hourly": [],
-          "per_diem_daily": [],
           "ot_multiplier": []
         }
       }
